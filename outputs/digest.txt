@@ -1,0 +1,11 @@
+# Science YouTube Weekly Digest
+
+• **Kurzgesagt and SmarterEveryDay are crushing it**: Kurzgesagt's latest hit +225.1% above their baseline, while SmarterEveryDay saw +130.3%—both massive outliers in the positive direction. Given SmarterEveryDay's notoriously sparse 48.5-day upload schedule, this suggests their infrequent content drops hit hard when they land.
+
+• **NileRed's chemistry content tanked this week**: Despite boasting the highest engagement rate (5.759%) and an eye-popping 45.94% views-per-subscriber ratio, their latest video underperformed by -74.6%—a red flag for a creator typically dependent on novelty-driven viewership.
+
+• **Veritasium is oddly quiet**: The submarine navigation deep-dive came in 43.8% below baseline despite their aggressive 3.5-day upload cadence and solid 2.929% engagement rate. Either the topic missed the mark or algorithm favoritism shifted elsewhere.
+
+• **Mark Rober trending neutral**: A modest -23.2% dip on 'Lowest Heart Rate Wins!' is well within noise for a creator pulling 2.356M daily views from their 81M subscriber base—business as usual for the algorithm's heavyweight.
+
+• **Engagement rates correlate inversely with subscriber count**: The smaller creators (SmarterEveryDay, NileRed, Kurzgesagt) are 1.5–2.5x more engaging than Mark Rober, suggesting niche audiences remain stickier than mass-market reach.

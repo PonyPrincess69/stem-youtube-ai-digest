@@ -1,0 +1,52 @@
+[
+  {
+    "handle": "@MarkRober",
+    "title": "Mark Rober",
+    "subscriber_count": 81200000,
+    "avg_engagement_rate": 2.356,
+    "views_per_subscriber_pct": 8.83,
+    "upload_cadence_days": 8.2,
+    "latest_vs_average_pct": -23.2,
+    "latest_video_title": "Lowest Heart Rate Wins!"
+  },
+  {
+    "handle": "@veritasium",
+    "title": "Veritasium",
+    "subscriber_count": 21100000,
+    "avg_engagement_rate": 2.929,
+    "views_per_subscriber_pct": 15.1,
+    "upload_cadence_days": 3.5,
+    "latest_vs_average_pct": -43.8,
+    "latest_video_title": "How do submarines know where they are?"
+  },
+  {
+    "handle": "@kurzgesagt",
+    "title": "Kurzgesagt \u2013 In a Nutshell",
+    "subscriber_count": 25500000,
+    "avg_engagement_rate": 4.628,
+    "views_per_subscriber_pct": 8.42,
+    "upload_cadence_days": 7.8,
+    "latest_vs_average_pct": 225.1,
+    "latest_video_title": "Why Humanity Will Never Leave The Solar System"
+  },
+  {
+    "handle": "@SmarterEveryDay",
+    "title": "SmarterEveryDay",
+    "subscriber_count": 11900000,
+    "avg_engagement_rate": 4.448,
+    "views_per_subscriber_pct": 11.37,
+    "upload_cadence_days": 48.5,
+    "latest_vs_average_pct": 130.3,
+    "latest_video_title": "The PROBLEM with Capitalism - Smarter Every Day 316"
+  },
+  {
+    "handle": "@NileRed",
+    "title": "NileRed",
+    "subscriber_count": 10800000,
+    "avg_engagement_rate": 5.759,
+    "views_per_subscriber_pct": 45.94,
+    "upload_cadence_days": 50.5,
+    "latest_vs_average_pct": -74.6,
+    "latest_video_title": "Making color changing mercury"
+  }
+]
